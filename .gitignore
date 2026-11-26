@@ -1,0 +1,21 @@
+# AutoCAD / Plant 3D temporary locks & backups
+*.dwl
+*.dwl2
+*.bak
+*.sv$
+*.ac$
+*.err
+*.plck
+*.lock
+**/Project Recycle Bin/
+
+# Office temporary lock files
+~$*
+
+# OneDrive machine-conflict copies
+*DESKTOP-52LLEO9*
+*LGGramFer*
+
+# OS metadata
+Thumbs.db
+desktop.ini
