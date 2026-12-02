@@ -29,6 +29,6 @@ El P&ID Rev. 5 tiene tres discrepancias con el resto de documentos del paquete (
 
 ## Acciones
 
-- [ ] Corregir el número de L-101-B (M1)
-- [ ] Añadir el venteo de TK-201 (M2)
+- [x] Corregir el número de L-101-B (M1)
+- [x] Añadir el venteo de TK-201 (M2)
 - [ ] Añadir válvulas de aislamiento, bypass y drenaje de la balsa (M3)
